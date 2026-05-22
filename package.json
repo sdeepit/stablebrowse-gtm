@@ -1,0 +1,29 @@
+{
+  "name": "stablebrowse-gtm",
+  "version": "0.1.0",
+  "description": "Go-to-market automation: Apollo enrichment, StableBrowse browser agents, LinkedIn/social prospecting",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "check": "tsc --noEmit",
+    "prospect": "tsx src/cli.ts prospect",
+    "enrich": "tsx src/cli.ts enrich",
+    "search-people": "tsx src/cli.ts search-people",
+    "export": "tsx src/cli.ts export"
+  },
+  "dependencies": {
+    "commander": "^13.1.0",
+    "csv-parse": "^5.6.0",
+    "csv-stringify": "^6.5.0",
+    "dotenv": "^16.4.0",
+    "exa-js": "^1.4.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
